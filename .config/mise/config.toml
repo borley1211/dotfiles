@@ -36,6 +36,12 @@ uv = "latest"
 "aqua:starship/starship" = "latest"
 "aqua:cli/cli" = "latest"
 "aqua:junegunn/fzf" = "latest"
+"npm:google-mcp-suite" = "latest"
+agy = "latest"
 
 [settings.npm]
 package_manager = "pnpm"
+
+[env]
+# agy自身の自動更新を止め、更新はmiseに任せる
+AGY_CLI_DISABLE_AUTO_UPDATE = "true"
