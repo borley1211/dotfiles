@@ -16,5 +16,10 @@
         "remove tools",
         "IDE settings"
     ],
-    "makefile.configureOnOpen": true
+    "makefile.configureOnOpen": true,
+    "workbench.colorCustomizations": {
+        "statusBar.noFolderBackground": "#053610",
+        "statusBar.noFolderForeground": "#EEFDF1"
+    },
+    "markdown.validate.enabled": true
 }
