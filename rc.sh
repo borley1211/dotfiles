@@ -101,3 +101,12 @@ fi
 export DOT_REPO="https://github.com/borley1211/dotfiles"
 export DOT_DIR="$DOTPATH"
 
+# pnpm global bin
+export PNPM_HOME="$HOME/Library/pnpm"
+if [ -d "$PNPM_HOME/bin" ]; then
+  case ":$PATH:" in
+    *":$PNPM_HOME/bin:"*) ;;
+    *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+  esac
+fi
+
